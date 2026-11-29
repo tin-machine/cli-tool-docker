@@ -188,13 +188,13 @@ RUN git clone --depth 1 --branch "${TMUX_VERSION}" https://github.com/tmux/tmux.
 FROM build AS lazygit
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 ARG TARGETARCH
-RUN VER=$(curl -s https://api.github.com/repos/jesseduffield/lazygit/releases/latest | jq -r .tag_name | sed 's/^v//'); \
-    case "$TARGETARCH" in \
-      amd64)  A=Linux_x86_64 ;; \
-      arm64)  A=Linux_arm64  ;; \
+ARG LAZYGIT_VERSION=v0.66.3
+RUN case "$TARGETARCH" in \
+      amd64)  A=linux_x86_64 ;; \
+      arm64)  A=linux_arm64  ;; \
       *) echo "Unsupported TARGETARCH: $TARGETARCH"; exit 1 ;; \
     esac; \
-    curl -L -o /tmp/lazygit.tar.gz "https://github.com/jesseduffield/lazygit/releases/download/v${VER}/lazygit_${VER}_${A}.tar.gz"; \
+    curl -fL -o /tmp/lazygit.tar.gz "https://github.com/jesseduffield/lazygit/releases/download/${LAZYGIT_VERSION}/lazygit_${LAZYGIT_VERSION#v}_${A}.tar.gz"; \
     mkdir -p /out && tar -xzf /tmp/lazygit.tar.gz -C /out lazygit
 
 # =========================
@@ -225,6 +225,7 @@ RUN export RUSTUP_HOME=/out/opt/rustup && \
 # =========================
 FROM build AS nerdctl-install
 ARG TARGETARCH
+ARG NERDCTL_VERSION=v2.4.2
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 # 作業用ディレクトリを固定で用意して切り替える
 WORKDIR /tmp/nerdctl
@@ -233,10 +234,9 @@ RUN case "$TARGETARCH" in \
       arm64)  A=arm64 ;; \
       *) echo "Unsupported TARGETARCH: $TARGETARCH"; exit 1 ;; \
     esac; \
-    VER=$(curl -s https://api.github.com/repos/containerd/nerdctl/releases/latest | jq -r .tag_name); \
-    F="nerdctl-full-${VER#v}-linux-${A}.tar.gz"; \
-    URL="https://github.com/containerd/nerdctl/releases/download/${VER}/${F}"; \
-    curl -LO "$URL"; \
+    F="nerdctl-full-${NERDCTL_VERSION#v}-linux-${A}.tar.gz"; \
+    URL="https://github.com/containerd/nerdctl/releases/download/${NERDCTL_VERSION}/${F}"; \
+    curl -fLO "$URL"; \
     tar -xzf "$F"; \
     install -d /out/bin; \
     cp -a ./bin/* /out/bin/
@@ -417,6 +417,7 @@ RUN set -eux; \
 
 # DevRag (Markdown RAG MCP server)
 ARG DEVRAG_VERSION=v1.4.4
+# Extract native libraries only from the pinned official PyPI wheels.
 ARG ONNXRUNTIME_VERSION=1.22.0
 # hadolint ignore=SC2016
 RUN set -eux; \
@@ -424,27 +425,32 @@ RUN set -eux; \
       amd64) \
         DEVRAG_ARCH=linux-x64; \
         DEVRAG_SHA256=6e852e619fcb89b064396ee2a32a3fe9173a699a8d92a68723c1124aeadc2bc8; \
-        ONNXRUNTIME_ARCH=linux-x64; \
-        ONNXRUNTIME_SHA256=8344d55f93d5bc5021ce342db50f62079daf39aaafb5d311a451846228be49b3 ;; \
+        ONNXRUNTIME_ARCH=x86_64; \
+        ONNXRUNTIME_WHEEL_PATH=8c/60/16d219b8868cc8e8e51a68519873bdb9f5f24af080b62e917a13fff9989b; \
+        ONNXRUNTIME_SHA256=6964a975731afc19dc3418fad8d4e08c48920144ff590149429a5ebe0d15fb3c ;; \
       arm64) \
         DEVRAG_ARCH=linux-arm64; \
         DEVRAG_SHA256=068cf0ff6cceb2091c6ad1e590d14194b290f09d74e131458a668840927cf5b5; \
-        ONNXRUNTIME_ARCH=linux-aarch64; \
-        ONNXRUNTIME_SHA256=bb76395092d150b52c7092dc6b8f2fe4d80f0f3bf0416d2f269193e347e24702 ;; \
+        ONNXRUNTIME_ARCH=aarch64; \
+        ONNXRUNTIME_WHEEL_PATH=03/79/36f910cd9fc96b444b0e728bba14607016079786adf032dae61f7c63b4aa; \
+        ONNXRUNTIME_SHA256=c8601128eaef79b636152aea76ae6981b7c9fc81a618f584c15d78d42b310f1c ;; \
       *) \
         echo "Unsupported TARGETARCH: $TARGETARCH" >&2; exit 1 ;; \
     esac; \
     DEVRAG_TARBALL="/tmp/devrag-${DEVRAG_ARCH}.tar.gz"; \
-    ONNXRUNTIME_TARBALL="/tmp/onnxruntime-${ONNXRUNTIME_ARCH}.tgz"; \
+    ONNXRUNTIME_WHEEL="/tmp/onnxruntime-${ONNXRUNTIME_ARCH}.whl"; \
     curl -fsSL -o "${DEVRAG_TARBALL}" "https://github.com/tomohiro-owada/devrag/releases/download/${DEVRAG_VERSION}/devrag-${DEVRAG_ARCH}.tar.gz"; \
     echo "${DEVRAG_SHA256}  ${DEVRAG_TARBALL}" | sha256sum -c -; \
     install -d "/opt/devrag/${DEVRAG_VERSION}"; \
     tar -xzf "${DEVRAG_TARBALL}" -C "/opt/devrag/${DEVRAG_VERSION}"; \
     test -x "/opt/devrag/${DEVRAG_VERSION}/devrag-${DEVRAG_ARCH}"; \
-    curl -fsSL -o "${ONNXRUNTIME_TARBALL}" "https://github.com/microsoft/onnxruntime/releases/download/v${ONNXRUNTIME_VERSION}/onnxruntime-${ONNXRUNTIME_ARCH}-${ONNXRUNTIME_VERSION}.tgz"; \
-    echo "${ONNXRUNTIME_SHA256}  ${ONNXRUNTIME_TARBALL}" | sha256sum -c -; \
-    install -d /opt/onnxruntime; \
-    tar -xzf "${ONNXRUNTIME_TARBALL}" -C /opt/onnxruntime; \
+    curl -fsSL -o "${ONNXRUNTIME_WHEEL}" "https://files.pythonhosted.org/packages/${ONNXRUNTIME_WHEEL_PATH}/onnxruntime-${ONNXRUNTIME_VERSION}-cp312-cp312-manylinux_2_27_${ONNXRUNTIME_ARCH}.manylinux_2_28_${ONNXRUNTIME_ARCH}.whl"; \
+    echo "${ONNXRUNTIME_SHA256}  ${ONNXRUNTIME_WHEEL}" | sha256sum -c -; \
+    ONNXRUNTIME_DIR="/opt/onnxruntime/onnxruntime-${ONNXRUNTIME_ARCH}-${ONNXRUNTIME_VERSION}"; \
+    install -d "${ONNXRUNTIME_DIR}/lib"; \
+    unzip -j "${ONNXRUNTIME_WHEEL}" "onnxruntime/capi/libonnxruntime.so.${ONNXRUNTIME_VERSION}" 'onnxruntime/capi/libonnxruntime_providers_shared.so' -d "${ONNXRUNTIME_DIR}/lib"; \
+    unzip -j "${ONNXRUNTIME_WHEEL}" onnxruntime/LICENSE onnxruntime/ThirdPartyNotices.txt -d "${ONNXRUNTIME_DIR}"; \
+    ln -s "libonnxruntime.so.${ONNXRUNTIME_VERSION}" "${ONNXRUNTIME_DIR}/lib/libonnxruntime.so"; \
     ln -sf "/opt/onnxruntime/onnxruntime-${ONNXRUNTIME_ARCH}-${ONNXRUNTIME_VERSION}/lib/libonnxruntime.so" "/opt/onnxruntime/onnxruntime-${ONNXRUNTIME_ARCH}-${ONNXRUNTIME_VERSION}/lib/onnxruntime.so"; \
     chown -R root:root "/opt/devrag/${DEVRAG_VERSION}" "/opt/onnxruntime/onnxruntime-${ONNXRUNTIME_ARCH}-${ONNXRUNTIME_VERSION}"; \
     printf '%s\n' \
@@ -455,7 +461,7 @@ RUN set -eux; \
       "exec \"/opt/devrag/${DEVRAG_VERSION}/devrag-${DEVRAG_ARCH}\" \"\$@\"" \
       > /usr/local/bin/devrag; \
     chmod 0755 /usr/local/bin/devrag; \
-    rm -f "${DEVRAG_TARBALL}" "${ONNXRUNTIME_TARBALL}"; \
+    rm -f "${DEVRAG_TARBALL}" "${ONNXRUNTIME_WHEEL}"; \
     devrag --version
 
 # leaf (markdown previewer)
