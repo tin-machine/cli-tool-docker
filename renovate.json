@@ -41,6 +41,14 @@
       "matchStrings": ["ARG NERDCTL_VERSION=(?<currentValue>v\\d+\\.\\d+\\.\\d+)"],
       "depNameTemplate": "containerd/nerdctl",
       "datasourceTemplate": "github-releases"
+    },
+    {
+      "customType": "regex",
+      "description": "Dockerfile の Pi Coding Agent の固定バージョンを更新する",
+      "managerFilePatterns": ["/^Dockerfile$/"],
+      "matchStrings": ["ARG PI_CODING_AGENT_VERSION=(?<currentValue>\\d+\\.\\d+\\.\\d+)"],
+      "depNameTemplate": "@earendil-works/pi-coding-agent",
+      "datasourceTemplate": "npm"
     }
   ],
   "packageRules": [
@@ -61,6 +69,10 @@
       "matchUpdateTypes": ["patch", "pin", "digest"],
       "automerge": true,
       "automergeType": "pr"
+    },
+    {
+      "matchPackageNames": ["@earendil-works/pi-coding-agent"],
+      "automerge": false
     }
   ],
   "prHourlyLimit": 3,
