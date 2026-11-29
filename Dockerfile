@@ -188,13 +188,13 @@ RUN git clone --depth 1 --branch "${TMUX_VERSION}" https://github.com/tmux/tmux.
 FROM build AS lazygit
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 ARG TARGETARCH
-RUN VER=$(curl -s https://api.github.com/repos/jesseduffield/lazygit/releases/latest | jq -r .tag_name | sed 's/^v//'); \
-    case "$TARGETARCH" in \
-      amd64)  A=Linux_x86_64 ;; \
-      arm64)  A=Linux_arm64  ;; \
+ARG LAZYGIT_VERSION=v0.66.3
+RUN case "$TARGETARCH" in \
+      amd64)  A=linux_x86_64 ;; \
+      arm64)  A=linux_arm64  ;; \
       *) echo "Unsupported TARGETARCH: $TARGETARCH"; exit 1 ;; \
     esac; \
-    curl -L -o /tmp/lazygit.tar.gz "https://github.com/jesseduffield/lazygit/releases/download/v${VER}/lazygit_${VER}_${A}.tar.gz"; \
+    curl -fL -o /tmp/lazygit.tar.gz "https://github.com/jesseduffield/lazygit/releases/download/${LAZYGIT_VERSION}/lazygit_${LAZYGIT_VERSION#v}_${A}.tar.gz"; \
     mkdir -p /out && tar -xzf /tmp/lazygit.tar.gz -C /out lazygit
 
 # =========================
@@ -217,6 +217,7 @@ RUN curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | \
 # =========================
 FROM build AS nerdctl-install
 ARG TARGETARCH
+ARG NERDCTL_VERSION=v2.4.2
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 # 作業用ディレクトリを固定で用意して切り替える
 WORKDIR /tmp/nerdctl
@@ -225,10 +226,9 @@ RUN case "$TARGETARCH" in \
       arm64)  A=arm64 ;; \
       *) echo "Unsupported TARGETARCH: $TARGETARCH"; exit 1 ;; \
     esac; \
-    VER=$(curl -s https://api.github.com/repos/containerd/nerdctl/releases/latest | jq -r .tag_name); \
-    F="nerdctl-full-${VER#v}-linux-${A}.tar.gz"; \
-    URL="https://github.com/containerd/nerdctl/releases/download/${VER}/${F}"; \
-    curl -LO "$URL"; \
+    F="nerdctl-full-${NERDCTL_VERSION#v}-linux-${A}.tar.gz"; \
+    URL="https://github.com/containerd/nerdctl/releases/download/${NERDCTL_VERSION}/${F}"; \
+    curl -fLO "$URL"; \
     tar -xzf "$F"; \
     install -d /out/bin; \
     cp -a ./bin/* /out/bin/
