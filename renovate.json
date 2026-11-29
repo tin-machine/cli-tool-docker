@@ -25,6 +25,22 @@
       "matchStrings": ["renovate-version: (?<currentValue>\\d+\\.\\d+\\.\\d+)"],
       "depNameTemplate": "renovatebot/renovate",
       "datasourceTemplate": "github-releases"
+    },
+    {
+      "customType": "regex",
+      "description": "Dockerfile の lazygit の固定バージョンを更新する",
+      "managerFilePatterns": ["/^Dockerfile$/"],
+      "matchStrings": ["ARG LAZYGIT_VERSION=(?<currentValue>v\\d+\\.\\d+\\.\\d+)"],
+      "depNameTemplate": "jesseduffield/lazygit",
+      "datasourceTemplate": "github-releases"
+    },
+    {
+      "customType": "regex",
+      "description": "Dockerfile の nerdctl の固定バージョンを更新する",
+      "managerFilePatterns": ["/^Dockerfile$/"],
+      "matchStrings": ["ARG NERDCTL_VERSION=(?<currentValue>v\\d+\\.\\d+\\.\\d+)"],
+      "depNameTemplate": "containerd/nerdctl",
+      "datasourceTemplate": "github-releases"
     }
   ],
   "packageRules": [
