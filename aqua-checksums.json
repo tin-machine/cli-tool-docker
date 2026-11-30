@@ -371,18 +371,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.40.2.pkg",
-      "checksum": "3B03319491C8CEE675CF71310A43BFC48EE61C9D706DDBF5B6716D3A8C25D393",
+      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.40.4.pkg",
+      "checksum": "C1C579B87F777D199936AC3472E87EC07E59A0B7B66927A5899BE0DC5E13F64C",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.40.2.zip",
-      "checksum": "EF8B0AB093D7924CAA6FD7BBC6581B92C56332EB20B4062305CE6CF63DA1F440",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.40.4.zip",
+      "checksum": "88961950FB3EF0B7190B40A1BCCAD0308B69186DBC575CB7C999B8C18959C635",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.40.2.zip",
-      "checksum": "A9AC0D635E97FAB65E234AE1519FA6BD2B02D72120BF965A8FF6EAF7611F1833",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.40.4.zip",
+      "checksum": "81F573C2A0ACE70CFB97AA4D014C17CBD605CB04CBAD09ADBC7AAF9C0979AE8E",
       "algorithm": "sha256"
     },
     {
@@ -441,8 +441,8 @@
       "algorithm": "sha256"
     },
     {
-      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.585.0/registry.yaml",
-      "checksum": "0FB3F31B7AF2CFF8BC0B7971133448060B47FA0DACF320EB4300B081917C4D35",
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.587.0/registry.yaml",
+      "checksum": "729309DB5E7562072096CFB1EA4B8DE7A6DC41A9A9D57F2923784EEFD422F330",
       "algorithm": "sha256"
     }
   ]
