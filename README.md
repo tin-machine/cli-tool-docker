@@ -97,6 +97,10 @@ Use $add-cli-tool to add <tool-name> to cli-tool-docker.
 
 この skill は Gemma 4 12B 級のローカル LLM でも迷いにくいように、読むファイル、`rg` の順序、導入経路の優先順位、編集対象、出力形式を固定している。
 
+## Lean 4
+
+開発イメージには公式配布物の Lean `4.36.0` と同梱の `lake` が入り、`elan` や初回起動時のツールチェーン取得は不要です。amd64 / arm64 の配布物を Dockerfile で個別に SHA-256 検証します。既存の Actions のイメージビルドで、非 root・ネットワークなしの状態で両 CLI と小さな定理を検査します。Charon / Aeneas は含みません。
+
 ## Renovate / aqua
 
 Renovate は `renovate.json` で GitHub Actions の digest pin と aqua package 更新を扱う。
