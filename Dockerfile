@@ -303,7 +303,26 @@ RUN set -eux; \
 # =========================
 # tools stage (集約)
 # =========================
+FROM base AS lean-install
+SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
+ARG TARGETARCH
+ENV LEAN_VERSION=4.36.0
+# Use the official release archive, which bundles both Lean and Lake.
+# hadolint ignore=DL3008
+RUN apt-get update && apt-get install -y --no-install-recommends zstd && rm -rf /var/lib/apt/lists/*
+RUN case "$TARGETARCH" in \
+      amd64) asset=linux; sha=2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb ;; \
+      arm64) asset=linux_aarch64; sha=35471998152191ef809418ce5bf61f8fc5f209e5e3be05b48bdc4949fdb3e726 ;; \
+      *) echo "Unsupported Lean architecture: $TARGETARCH" >&2; exit 1 ;; \
+    esac && \
+    curl -fsSL --retry 3 -o /tmp/lean.tar.zst "https://github.com/leanprover/lean4/releases/download/v${LEAN_VERSION}/lean-${LEAN_VERSION}-${asset}.tar.zst" && \
+    printf '%s  %s\n' "$sha" /tmp/lean.tar.zst | sha256sum -c - && \
+    mkdir -p /opt/lean && \
+    tar --zstd --no-same-owner -xf /tmp/lean.tar.zst -C /opt/lean --strip-components=1 && \
+    rm /tmp/lean.tar.zst
+
 FROM base AS tools
+COPY --from=lean-install /opt/lean /opt/lean
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 ARG TARGETARCH
 ARG PI_CODING_AGENT_VERSION=1.7.0
@@ -313,7 +332,7 @@ ENV CLOUDSDK_INSTALL_DIR=/usr/local/google-cloud-sdk \
     AQUA_GLOBAL_CONFIG=/usr/local/etc/aqua.yaml \
     AQUA_ROOT_DIR=/usr/local/aqua \
     VOLTA_HOME=/opt/volta \
-    PATH="/usr/local/bin:/usr/local/aqua/bin:/usr/local/google-cloud-sdk/google-cloud-sdk/bin:/opt/npm-global/bin:/opt/volta/bin:/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin"
+    PATH="/opt/lean/bin:/usr/local/bin:/usr/local/aqua/bin:/usr/local/google-cloud-sdk/google-cloud-sdk/bin:/opt/npm-global/bin:/opt/volta/bin:/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin"
 
 # gcc-11 参照を回避（必要要件に合わせて）
 RUN ln -sf "$(command -v gcc)" /usr/bin/gcc-11
@@ -577,6 +596,15 @@ RUN command -v age >/dev/null && \
     rustc --version && \
     cargo --version && \
     cargo fmt --version
+# Both architecture builds execute this offline as an unprivileged user.
+RUN --network=none work="$(mktemp -d)" && \
+    chmod 755 "$work" && \
+    printf '%s\n' 'theorem smoke : 2 + 2 = 4 := rfl' > "$work/Smoke.lean" && \
+    cd "$work" && \
+    runuser -u nobody -- env "PATH=$PATH" lean --version && \
+    runuser -u nobody -- env "PATH=$PATH" lake --version && \
+    runuser -u nobody -- env "PATH=$PATH" lean Smoke.lean && \
+    rm -rf "$work"
 # ホームを virtiofs（Rancher Desktop / Lima）でマウントすると、ディレクトリの所有者が
 # 0:0 と報告されることがあり（同じパスでも実行ごとに 502 になったり 0 になったりする）、
 # git が "detected dubious ownership" で止まる。
@@ -606,7 +634,7 @@ ENV DEBIAN_FRONTEND=noninteractive \
     AQUA_ROOT_DIR=/usr/local/aqua \
     VOLTA_HOME=/opt/volta \
     RUSTUP_HOME=/opt/rustup \
-    PATH=/opt/neovim/bin:/opt/tmux/bin:/opt/cni/bin:/opt/bin:/usr/local/bin:/usr/local/aqua/bin:/usr/local/google-cloud-sdk/google-cloud-sdk/bin:/opt/npm-global/bin:/opt/volta/bin:/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin
+    PATH=/opt/neovim/bin:/opt/tmux/bin:/opt/cni/bin:/opt/bin:/opt/lean/bin:/usr/local/bin:/usr/local/aqua/bin:/usr/local/google-cloud-sdk/google-cloud-sdk/bin:/opt/npm-global/bin:/opt/volta/bin:/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin
 ENTRYPOINT ["/usr/local/bin/entrypoint.bash"]
 CMD ["tail", "-F", "/dev/null"]
 
