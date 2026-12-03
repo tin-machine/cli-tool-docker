@@ -18,7 +18,7 @@ packages:
   - name: gohugoio/hugo@v0.170.0  # GolangのCMS
   - name: hadolint/hadolint@v2.15.1  # hadolint: Dockerfile linter
   - name: helm/helm@v4.3.2  # helm: Kubernetes パッケージマネージャ
-  - name: kayac/ecspresso@v2.8.9
+  - name: kayac/ecspresso@v3.0.0
   - name: kubernetes/kubectl@v1.37.2  # kubectl: Kubernetes CLI
   - name: mikefarah/yq@v4.54.3  # yq: YAML processor
   - name: raviqqe/muffet@v2.11.8  # link checker: website crawler
