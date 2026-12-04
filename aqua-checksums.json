@@ -26,28 +26,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.8/uv-aarch64-apple-darwin.tar.gz",
-      "checksum": "6B71028A6B904F2AE3340EF52E595512DE807D06C0A20EAEF2F692581B246558",
+      "id": "github_release/github.com/astral-sh/uv/0.13.9/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "5AECA67F2283F75235DE40D0BD9C0A5BBC5FCE23B6D48B3BF9FA1B2DB08382CA",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.8/uv-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "0C6F8593FCF1EADFC60E663B685C408267559D7C5D61C689BBB9F3A7E369BA32",
+      "id": "github_release/github.com/astral-sh/uv/0.13.9/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "37FBB7C5BC66CF99C12AA881949D216181E201DEC449772C4329E56487D61179",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.8/uv-x86_64-apple-darwin.tar.gz",
-      "checksum": "A04C2FFEAC28B2003A2C13CAF538AB425FCD7DEF3E4A41571F4A8FB370A66AF3",
+      "id": "github_release/github.com/astral-sh/uv/0.13.9/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "617A3211261B0FC739562F0071AA34E9739797C510208EDE8E2977C30903D041",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.8/uv-x86_64-pc-windows-msvc.zip",
-      "checksum": "529E78A9CEC6CD7E3E014F7ECD8BDA0C113969D4ED0F2EFEEDB85C30943325B8",
+      "id": "github_release/github.com/astral-sh/uv/0.13.9/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "EDD61F7F5728A56CC62455386661860BDFC7BAB65872F39B0C25BDCC1D8E1BEB",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.8/uv-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "61FB26DABC4F0CF1D050FC6C67D40E43E4FAE2994AF21EBC1E050B233BF2B5ED",
+      "id": "github_release/github.com/astral-sh/uv/0.13.9/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "58CCF5F1792B8A5A88D01BC910EA131A8B3DB4A319A17AD5FAD75E0845A3E271",
       "algorithm": "sha256"
     },
     {
@@ -71,28 +71,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.170.0/hugo_0.170.0_darwin-universal.pkg",
-      "checksum": "B9DFC437DF19DFD44720CAF2E0BA7F9CA5C2E61164F2F4C53456F74D6FA28D22",
+      "id": "github_release/github.com/gohugoio/hugo/v0.170.1/hugo_0.170.1_darwin-universal.pkg",
+      "checksum": "F7672F5E47F13C488ECD9AE96450ED9D2044629D60FE23570312E896C1918D73",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.170.0/hugo_0.170.0_linux-amd64.tar.gz",
-      "checksum": "0930754EC22AD2DD1A252F8C31A5E57FACCC9D15F1C3D381DDAFCB96EEB8AEF0",
+      "id": "github_release/github.com/gohugoio/hugo/v0.170.1/hugo_0.170.1_linux-amd64.tar.gz",
+      "checksum": "841A5462853AEFC9942E4DE1E8A5D75584B6A5181941E6AD3F1D745190E03CD8",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.170.0/hugo_0.170.0_linux-arm64.tar.gz",
-      "checksum": "4EC3ACD12AC17DBFFB34FA453D3630DC0926A2314C8CD4964A550CFA9A4DBC73",
+      "id": "github_release/github.com/gohugoio/hugo/v0.170.1/hugo_0.170.1_linux-arm64.tar.gz",
+      "checksum": "6F57F13BC47C000C0D36C7F5A446D6C06F7956D8E102CC2A13735E0C0225B2D2",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.170.0/hugo_0.170.0_windows-amd64.zip",
-      "checksum": "56C2BC95F3FC0B6BE060F0A4A23A0287FB3954C6595F6F170B49330366083DF5",
+      "id": "github_release/github.com/gohugoio/hugo/v0.170.1/hugo_0.170.1_windows-amd64.zip",
+      "checksum": "E4A8BEC642B5D18F451452FAFB318BBB6B7F09E5208F3DCA76A204C888C9E072",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.170.0/hugo_0.170.0_windows-arm64.zip",
-      "checksum": "98DC85253CF260713A38121D4521AF5C3657291950F438906B386543C9040DEA",
+      "id": "github_release/github.com/gohugoio/hugo/v0.170.1/hugo_0.170.1_windows-arm64.zip",
+      "checksum": "5D19B657EC60144F75CD326D9E82A0E55FCD72E8E4ED178562DDD5856B6E1757",
       "algorithm": "sha256"
     },
     {
@@ -291,33 +291,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tofuutils/tenv/v4.15.1/tenv_v4.15.1_Darwin_arm64.tar.gz",
-      "checksum": "46697B3F8E94596B9FB354ACB22F238746AC5A1E07F9627E383405D81F221C41",
+      "id": "github_release/github.com/tofuutils/tenv/v4.16.9/tenv_v4.16.9_Darwin_arm64.tar.gz",
+      "checksum": "76DEC98E7D900FFBE75DD28ACCDDA0FECCF2F0C3060B6F03EA63D29728913BBD",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tofuutils/tenv/v4.15.1/tenv_v4.15.1_Darwin_x86_64.tar.gz",
-      "checksum": "29A912BA349F463CD3808C3EB6A01556E9AED820273EF5E9F2FDAA0630EC4DBE",
+      "id": "github_release/github.com/tofuutils/tenv/v4.16.9/tenv_v4.16.9_Darwin_x86_64.tar.gz",
+      "checksum": "FE577E84491A319F2DBFCEF32E439C05485A5F85DB34174B0A4EDD10A724AE6F",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tofuutils/tenv/v4.15.1/tenv_v4.15.1_Linux_arm64.tar.gz",
-      "checksum": "7EA9BAFCFD9145F69751E94FBDC42A6CD3D161002B04E0A5BAE3D53E3E88278B",
+      "id": "github_release/github.com/tofuutils/tenv/v4.16.9/tenv_v4.16.9_Linux_arm64.tar.gz",
+      "checksum": "E6065F096500A3C2131A72FF8E77EA91603B3DE672889AD5FDCB79A29DFB5BB9",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tofuutils/tenv/v4.15.1/tenv_v4.15.1_Linux_x86_64.tar.gz",
-      "checksum": "0D931096EEFB9D9147BC23F3F29F9BF302A2EE8D3455A86D0171787A7B06BCE6",
+      "id": "github_release/github.com/tofuutils/tenv/v4.16.9/tenv_v4.16.9_Linux_x86_64.tar.gz",
+      "checksum": "C64CE2DE9A9B49B1307D0BB43AC38B20B878046E997672962258D4088A3D7D13",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tofuutils/tenv/v4.15.1/tenv_v4.15.1_Windows_arm64.zip",
-      "checksum": "412990B5CA754578BA6D31C6F66D98109A9FFAABEA89B1B0D68E4F226EF3181F",
+      "id": "github_release/github.com/tofuutils/tenv/v4.16.9/tenv_v4.16.9_Windows_arm64.zip",
+      "checksum": "EA4A2B25732F55CD5E2C095D62E3F6620CF680064DCACD5D4659F2DF25D0BBB8",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tofuutils/tenv/v4.15.1/tenv_v4.15.1_Windows_x86_64.zip",
-      "checksum": "EC05686751AED00B97CDA73E8B6C7A7386FC3110C2F312505C6E2762E1978556",
+      "id": "github_release/github.com/tofuutils/tenv/v4.16.9/tenv_v4.16.9_Windows_x86_64.zip",
+      "checksum": "EE08DC687E3E97C7EF493A6A6DA53B48ACFA67F0589E227AEE2D3F471BD188C9",
       "algorithm": "sha256"
     },
     {
@@ -371,18 +371,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.40.4.pkg",
-      "checksum": "C1C579B87F777D199936AC3472E87EC07E59A0B7B66927A5899BE0DC5E13F64C",
+      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.41.1.pkg",
+      "checksum": "FCC64D3B7C5425A7E236BFB2FABA4CBDFA580F888C7165268715E474D9D1408D",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.40.4.zip",
-      "checksum": "88961950FB3EF0B7190B40A1BCCAD0308B69186DBC575CB7C999B8C18959C635",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.41.1.zip",
+      "checksum": "83F3BB8440CF6A05E6289F8024126B8C8E15E9513ADFE0D6C059747350CDB1E2",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.40.4.zip",
-      "checksum": "81F573C2A0ACE70CFB97AA4D014C17CBD605CB04CBAD09ADBC7AAF9C0979AE8E",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.41.1.zip",
+      "checksum": "F1B67518C009E9DEB94152AABA5CC015E80AF6B0630A7931D3662DF42B5F568E",
       "algorithm": "sha256"
     },
     {
@@ -441,8 +441,8 @@
       "algorithm": "sha256"
     },
     {
-      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.587.0/registry.yaml",
-      "checksum": "729309DB5E7562072096CFB1EA4B8DE7A6DC41A9A9D57F2923784EEFD422F330",
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.589.0/registry.yaml",
+      "checksum": "E785A69E1CEF8A92F09079E96B7156FA4515255FEE4D58C1E9DCDAB23D96DCA2",
       "algorithm": "sha256"
     }
   ]
