@@ -151,33 +151,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v2.8.9/ecspresso_2.8.9_darwin_amd64.tar.gz",
-      "checksum": "4BE7E24B6AC6A7A4DF34F39FC1D29FF0918140BCC511B80EAA51F79201DED9A4",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_darwin_amd64.tar.gz",
+      "checksum": "FDFB490D3373BB93B7D58C1729F8069DD05C95EAB47CF1D261E53C06E4CA8C1E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v2.8.9/ecspresso_2.8.9_darwin_arm64.tar.gz",
-      "checksum": "2386FEC01D3F7414231C4816FF43D53CF1EF44F84A7392E09ADC3509D7BEE63B",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_darwin_arm64.tar.gz",
+      "checksum": "7D47A96CEA99C64D6913417BF886CCB704E0D248B0A35EF4CCB1D1930988CFD0",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v2.8.9/ecspresso_2.8.9_linux_amd64.tar.gz",
-      "checksum": "85B071D9325C073D2E0BDF765B1C565E3CE5AFD52DE4A7C5B10CBCE0A09731BA",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_linux_amd64.tar.gz",
+      "checksum": "7A66F09F72BBD3CB581763A7B22825438137AD8EE56D596321609EE364DD6B42",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v2.8.9/ecspresso_2.8.9_linux_arm64.tar.gz",
-      "checksum": "9274E5DB8CC1B73DBE6F9C7205F6CA887C58192BE3399CDE611B4ACE76A463BC",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_linux_arm64.tar.gz",
+      "checksum": "F264358D016768FF05CE9DF1ED746533FA224266A81F63C2791BDECA40D94153",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v2.8.9/ecspresso_2.8.9_windows_amd64.tar.gz",
-      "checksum": "4E33471CABED4E5334A7B9D1EFF6EFFF2B8A8DA9E381C6BA8C7EBD20D3D837C9",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_windows_amd64.tar.gz",
+      "checksum": "28BD657F562DA91690530628D1C6085C09EE750E321BD7FC31A75B2D02B68FED",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v2.8.9/ecspresso_2.8.9_windows_arm64.tar.gz",
-      "checksum": "C824F3E4BE161359E493EEA9EFCE5813C81CB1DE957465EDA7D7637221DBAAE1",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_windows_arm64.tar.gz",
+      "checksum": "8E6D8D36BB7BCB279B03E8C11A33BC8541EC1F8E4BE1C860DDE290ED7EB3A8A2",
       "algorithm": "sha256"
     },
     {
