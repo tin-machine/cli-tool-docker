@@ -26,28 +26,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.9/uv-aarch64-apple-darwin.tar.gz",
-      "checksum": "5AECA67F2283F75235DE40D0BD9C0A5BBC5FCE23B6D48B3BF9FA1B2DB08382CA",
+      "id": "github_release/github.com/astral-sh/uv/0.13.10/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "E419BF07533BDBF48795FC793601C834DD79DB57A8C49CE8E25CFE3A8639958D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.9/uv-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "37FBB7C5BC66CF99C12AA881949D216181E201DEC449772C4329E56487D61179",
+      "id": "github_release/github.com/astral-sh/uv/0.13.10/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "68174084FE40B6300361C5B2038066120DC62C92920C22A0F31F6FC74B066B57",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.9/uv-x86_64-apple-darwin.tar.gz",
-      "checksum": "617A3211261B0FC739562F0071AA34E9739797C510208EDE8E2977C30903D041",
+      "id": "github_release/github.com/astral-sh/uv/0.13.10/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "153E03197588204C04FC4C81CC4BAFBFA4280222A385E4EE36A87AEEC0AE63B4",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.9/uv-x86_64-pc-windows-msvc.zip",
-      "checksum": "EDD61F7F5728A56CC62455386661860BDFC7BAB65872F39B0C25BDCC1D8E1BEB",
+      "id": "github_release/github.com/astral-sh/uv/0.13.10/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "297B3881FE1ADFB922BECC2C1613202ABB41DC83EA5FF43D472AA087CA1F8683",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.9/uv-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "58CCF5F1792B8A5A88D01BC910EA131A8B3DB4A319A17AD5FAD75E0845A3E271",
+      "id": "github_release/github.com/astral-sh/uv/0.13.10/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "5597970380083A340B7983AF05A84824B4DB1C62B7059C796935B7FD6DC95FD2",
       "algorithm": "sha256"
     },
     {
@@ -206,33 +206,33 @@
       "algorithm": "sha512"
     },
     {
-      "id": "github_release/github.com/raviqqe/muffet/v2.11.8/muffet_darwin_amd64.tar.gz",
-      "checksum": "A7C3E02EDB3DE54D98B049420EE34530515C6EA3AA2716A5BC561C51AE02CF88",
+      "id": "github_release/github.com/raviqqe/muffet/v2.11.10/muffet_darwin_amd64.tar.gz",
+      "checksum": "46A6C0AD2F33E109A1013F7020BED945E1105D5FE98DCF9A70D955D82927C4D0",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/raviqqe/muffet/v2.11.8/muffet_darwin_arm64.tar.gz",
-      "checksum": "2D3E0B7D2D32FB163BA7BE9345F87C7656A55C9401FA69B7C30A7202FD325046",
+      "id": "github_release/github.com/raviqqe/muffet/v2.11.10/muffet_darwin_arm64.tar.gz",
+      "checksum": "41C64DF188629C4ED994B4DE47E91795C8D762611110F090AA46E5E474D9BF68",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/raviqqe/muffet/v2.11.8/muffet_linux_amd64.tar.gz",
-      "checksum": "A8D84D11913C84F896380F6338B3104B3343095A94CD0C4FBC2DA2ACABC97FE7",
+      "id": "github_release/github.com/raviqqe/muffet/v2.11.10/muffet_linux_amd64.tar.gz",
+      "checksum": "CE8D1709624333A57DC5B40D1F37406B6DD603443DA019EE5FA8AB9DE83BE798",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/raviqqe/muffet/v2.11.8/muffet_linux_arm64.tar.gz",
-      "checksum": "9654E437372A9E7C869949E509061F0582B16653EEE5984593362C343CF10801",
+      "id": "github_release/github.com/raviqqe/muffet/v2.11.10/muffet_linux_arm64.tar.gz",
+      "checksum": "6036AD2D25383F1E4B459856F43ADD532D155FF31D18B2B401273A4CB31589A5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/raviqqe/muffet/v2.11.8/muffet_windows_amd64.zip",
-      "checksum": "364D6213D9D5341287833D65CD41BD228D19A58373B213851448217CA7B718E5",
+      "id": "github_release/github.com/raviqqe/muffet/v2.11.10/muffet_windows_amd64.zip",
+      "checksum": "3FC1057373CE5D55DEBF5730622201311906D4FB81192D62B741B288CE20C263",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/raviqqe/muffet/v2.11.8/muffet_windows_arm64.zip",
-      "checksum": "187B81C6E1F57673972537880D5BF6DE38E04B953A0DAF496D5C2B4790087044",
+      "id": "github_release/github.com/raviqqe/muffet/v2.11.10/muffet_windows_arm64.zip",
+      "checksum": "FE1EDD9BB8568C438494EFF331D177A68702462E2A307049BDEA71DF8B2FD74E",
       "algorithm": "sha256"
     },
     {
@@ -371,48 +371,48 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.41.1.pkg",
-      "checksum": "FCC64D3B7C5425A7E236BFB2FABA4CBDFA580F888C7165268715E474D9D1408D",
+      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.42.5.pkg",
+      "checksum": "9F69F236D7CEB66945C83DAA39F95B692C7A6AD8DA73BED67D570EE3CFE503D0",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.41.1.zip",
-      "checksum": "83F3BB8440CF6A05E6289F8024126B8C8E15E9513ADFE0D6C059747350CDB1E2",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.42.5.zip",
+      "checksum": "57CB17BDD0327A5685A12D3255B7A3B223F639F566E934EF3D2FA4557BD71675",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.41.1.zip",
-      "checksum": "F1B67518C009E9DEB94152AABA5CC015E80AF6B0630A7931D3662DF42B5F568E",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.42.5.zip",
+      "checksum": "7694A5B0BDD31DDCCDBE9C103849CFE1A2AA4B4768E803A50AE94610AA970800",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.2/bin/darwin/amd64/kubectl",
-      "checksum": "88379AFF5C8111DE6BE0A394ADFFBA2819E44CDE269F3AB23CEF76DE1A48EAA8",
+      "id": "http/dl.k8s.io/v1.37.3/bin/darwin/amd64/kubectl",
+      "checksum": "82DB1BC2B466E9F46ED36D609D8C10523A425664E6E648A666DF252B9502FE9E",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.2/bin/darwin/arm64/kubectl",
-      "checksum": "55701AF0D51815EE335F240E48ACF0959C3C23017ED3FA816E880C4A92BAE581",
+      "id": "http/dl.k8s.io/v1.37.3/bin/darwin/arm64/kubectl",
+      "checksum": "7AC1234E7731E902E5AB2153E2ED29BBE7ABDDD7B0BE5FFD94AFB7DF47DA8F27",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.2/bin/linux/amd64/kubectl",
-      "checksum": "C04487523E7AA7D1493F7808174C899DB93D7A9CF57531420CD76B9BD415F8F4",
+      "id": "http/dl.k8s.io/v1.37.3/bin/linux/amd64/kubectl",
+      "checksum": "9A1B55AF2795B25DD288DBEF62387DB9B5530087AB918D28C6AD067F2E3CB07C",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.2/bin/linux/arm64/kubectl",
-      "checksum": "FCC16F63186659D9722014B7E02D5FDD2D4E669CB8C0AB66365D7D3B8BA03509",
+      "id": "http/dl.k8s.io/v1.37.3/bin/linux/arm64/kubectl",
+      "checksum": "DA160B41491CC5C5E575D78BB665810FB900F70FAD666D834094B24EC56D304F",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.2/bin/windows/amd64/kubectl.exe",
-      "checksum": "1691938F7DE0E931969F9968C3601CF32D6B0D573573AFB4CE471F3D28F51984",
+      "id": "http/dl.k8s.io/v1.37.3/bin/windows/amd64/kubectl.exe",
+      "checksum": "98EE2CE86421B2E2FF24B4D3C081883487694371B8CA2E40E125F413677A5337",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.2/bin/windows/arm64/kubectl.exe",
-      "checksum": "0F5965E47E4D864CF3409D8A744560B335A7C8244D0CAB25E5BBBA38738EF9AE",
+      "id": "http/dl.k8s.io/v1.37.3/bin/windows/arm64/kubectl.exe",
+      "checksum": "BF55DC93D14E9A49A57224E78088B6BB387564FF94C69090AC0ED22120F7F1F3",
       "algorithm": "sha256"
     },
     {
@@ -441,8 +441,8 @@
       "algorithm": "sha256"
     },
     {
-      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.589.0/registry.yaml",
-      "checksum": "E785A69E1CEF8A92F09079E96B7156FA4515255FEE4D58C1E9DCDAB23D96DCA2",
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.595.0/registry.yaml",
+      "checksum": "CEC75F043B63A78BF8DDCE54AFC48E98892DD439F15EA14D58341287B7495D1A",
       "algorithm": "sha256"
     }
   ]
