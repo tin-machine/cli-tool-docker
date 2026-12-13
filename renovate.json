@@ -44,6 +44,14 @@
     },
     {
       "customType": "regex",
+      "description": "Dockerfile の Codex CLI の固定バージョンを更新する",
+      "managerFilePatterns": ["/^Dockerfile$/"],
+      "matchStrings": ["ARG CODEX_VERSION=(?<currentValue>\\d+\\.\\d+\\.\\d+)"],
+      "depNameTemplate": "@openai/codex",
+      "datasourceTemplate": "npm"
+    },
+    {
+      "customType": "regex",
       "description": "Dockerfile の Pi Coding Agent の固定バージョンを更新する",
       "managerFilePatterns": ["/^Dockerfile$/"],
       "matchStrings": ["ARG PI_CODING_AGENT_VERSION=(?<currentValue>\\d+\\.\\d+\\.\\d+)"],
@@ -71,7 +79,7 @@
       "automergeType": "pr"
     },
     {
-      "matchPackageNames": ["@earendil-works/pi-coding-agent"],
+      "matchPackageNames": ["@earendil-works/pi-coding-agent", "@openai/codex"],
       "automerge": false
     }
   ],

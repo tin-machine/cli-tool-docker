@@ -363,6 +363,7 @@ RUN curl -sSfL -o /tmp/aqua.tar.gz "https://github.com/aquaproj/aqua/releases/do
 WORKDIR /
 
 # Volta（公式スクリプトで確実に導入）
+ARG CODEX_VERSION=0.177.4
 RUN curl -fsSL https://get.volta.sh | bash -s -- --skip-setup && \
     mkdir -p "$VOLTA_HOME" && \
     volta install node@v24.22.1 && \
@@ -370,12 +371,13 @@ RUN curl -fsSL https://get.volta.sh | bash -s -- --skip-setup && \
       tree-sitter-cli \
       @anthropic-ai/claude-code \
       @google/gemini-cli \
-      @openai/codex \
+      "@openai/codex@${CODEX_VERSION}" \
       openclaw \
       jsonlint \
       opencode-ai \
       markdownlint-cli \
       mcp-local-rag && \
+    test "$(codex --version)" = "codex-cli ${CODEX_VERSION}" && \
     npm_config_ignore_scripts=true volta install \
       "@earendil-works/pi-coding-agent@${PI_CODING_AGENT_VERSION}" && \
     pi --version && \
