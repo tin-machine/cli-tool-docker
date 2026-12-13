@@ -178,7 +178,7 @@ jobs:
             -e CLI_WORKSPACE_MODE=1 \
             -e CODEX_HOME=/work-state/codex \
             ghcr.io/${{ github.repository_owner }}/cli-tool-docker:arm64-${{ github.sha }} \
-            bash -lc 'test "$(id -u)" = "$CLI_USER_ID" && test "$HOME" = /work-home && test -w "$HOME" && test -w "$CODEX_HOME" && command -v git && command -v tmux && command -v nvim && command -v codex && command -v pi && command -v uvx'
+            bash -lc 'test "$(id -u)" = "$CLI_USER_ID" && test "$HOME" = /work-home && test -w "$HOME" && test -w "$CODEX_HOME" && command -v git && command -v tmux && command -v nvim && codex --version && command -v pi && command -v uvx'
       - name: Smoke test SSH login and tmux reconnect
         env:
           CLI_IMAGE_REF: ghcr.io/${{ github.repository_owner }}/cli-tool-docker:arm64-${{ github.sha }}
