@@ -325,7 +325,7 @@ FROM base AS tools
 COPY --from=lean-install /opt/lean /opt/lean
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 ARG TARGETARCH
-ARG PI_CODING_AGENT_VERSION=1.7.0
+ARG PI_CODING_AGENT_VERSION=1.10.0
 
 ENV CLOUDSDK_INSTALL_DIR=/usr/local/google-cloud-sdk \
     AQUA_VERSION=v2.65.2 \
@@ -363,7 +363,7 @@ RUN curl -sSfL -o /tmp/aqua.tar.gz "https://github.com/aquaproj/aqua/releases/do
 WORKDIR /
 
 # Volta（公式スクリプトで確実に導入）
-ARG CODEX_VERSION=0.177.4
+ARG CODEX_VERSION=0.178.0
 RUN curl -fsSL https://get.volta.sh | bash -s -- --skip-setup && \
     mkdir -p "$VOLTA_HOME" && \
     volta install node@v24.22.1 && \
