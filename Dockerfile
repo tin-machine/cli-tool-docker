@@ -188,7 +188,7 @@ RUN git clone --depth 1 --branch "${TMUX_VERSION}" https://github.com/tmux/tmux.
 FROM build AS lazygit
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 ARG TARGETARCH
-ARG LAZYGIT_VERSION=v0.66.3
+ARG LAZYGIT_VERSION=v0.67.0
 RUN case "$TARGETARCH" in \
       amd64)  A=linux_x86_64 ;; \
       arm64)  A=linux_arm64  ;; \
