@@ -151,33 +151,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_darwin_amd64.tar.gz",
-      "checksum": "FDFB490D3373BB93B7D58C1729F8069DD05C95EAB47CF1D261E53C06E4CA8C1E",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_darwin_amd64.tar.gz",
+      "checksum": "3314BB032CA6CBB83191D293879E786B5F00FBB8DEF36FBC1481F06899874953",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_darwin_arm64.tar.gz",
-      "checksum": "7D47A96CEA99C64D6913417BF886CCB704E0D248B0A35EF4CCB1D1930988CFD0",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_darwin_arm64.tar.gz",
+      "checksum": "AA2D31BE1E9D4491A5B19C27FDA14EE507CB54475F22F8181FD016EB2678C56C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_linux_amd64.tar.gz",
-      "checksum": "7A66F09F72BBD3CB581763A7B22825438137AD8EE56D596321609EE364DD6B42",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_linux_amd64.tar.gz",
+      "checksum": "7AB90EC65E71E0197D0D54D0F95DD0C6B7A454F8B772CC2B51FF81B1DED59F74",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_linux_arm64.tar.gz",
-      "checksum": "F264358D016768FF05CE9DF1ED746533FA224266A81F63C2791BDECA40D94153",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_linux_arm64.tar.gz",
+      "checksum": "3559D9E03DC6412B550219C2F76144135637000BDDDA53205AAEF03E5DE31FA3",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_windows_amd64.tar.gz",
-      "checksum": "28BD657F562DA91690530628D1C6085C09EE750E321BD7FC31A75B2D02B68FED",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_windows_amd64.tar.gz",
+      "checksum": "1BC92248086A0D1D0D2129980190A45FC41CBFF615C20B2951A0BEFECDCE4130",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_windows_arm64.tar.gz",
-      "checksum": "8E6D8D36BB7BCB279B03E8C11A33BC8541EC1F8E4BE1C860DDE290ED7EB3A8A2",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_windows_arm64.tar.gz",
+      "checksum": "0C91AA480B201200EF20B3E6364EB1883034BBCBB562961488C28FC0D72AB774",
       "algorithm": "sha256"
     },
     {
@@ -371,18 +371,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.43.1.pkg",
-      "checksum": "9572D606A47FE3EEAC2DE0FEEE774451058DC83EAC42531908186B1ED8B29AB0",
+      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.43.2.pkg",
+      "checksum": "C85493D8BA839A6185354BC2C66B2CD1A7603D8F43AAD8BB0C23AF8D540C671A",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.1.zip",
-      "checksum": "A21ACDA296FF391795C2CD70F500FBF1668D0BA9893F52F5B5FFAC33EFF4FA9A",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.2.zip",
+      "checksum": "52E04E8CA1543C04096CBEA59E5CAD719B7F3FBEFE78745ADA59EAB35CEE1A04",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.1.zip",
-      "checksum": "7BA41EB459DE9FCB6A631E4B3174D343F36DB868E83932B1E14F1DF87D9E34D7",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.2.zip",
+      "checksum": "2202F3325020120D15BB607616ADDAB35844ABC415ED948A325AA8D6B634B705",
       "algorithm": "sha256"
     },
     {
