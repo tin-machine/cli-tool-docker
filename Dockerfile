@@ -225,7 +225,7 @@ RUN export RUSTUP_HOME=/out/opt/rustup && \
 # =========================
 FROM build AS nerdctl-install
 ARG TARGETARCH
-ARG NERDCTL_VERSION=v2.4.2
+ARG NERDCTL_VERSION=v2.4.3
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 # 作業用ディレクトリを固定で用意して切り替える
 WORKDIR /tmp/nerdctl
