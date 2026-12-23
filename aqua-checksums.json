@@ -26,28 +26,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.12/uv-aarch64-apple-darwin.tar.gz",
-      "checksum": "D905E1A64548255C3ED1235FC933E5F7D0D5B7351D2B458C715D47577FE1412C",
+      "id": "github_release/github.com/astral-sh/uv/0.13.13/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "9E859AB62A9AD9A37AD8F33BB6982FD1529F1D6CD166355B77EB30FEC703A5E5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.12/uv-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "A7045EBD5C321A7682C7E4C0EB7E091AC5CE3596967323C5E408962197F34BFD",
+      "id": "github_release/github.com/astral-sh/uv/0.13.13/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "F6EAB0649A3544E687EF5ECACAC27130054FBBB53251F9BC97302BD10CD95FBE",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.12/uv-x86_64-apple-darwin.tar.gz",
-      "checksum": "ED4E96C5B2C69DC1D3F0866AD5E3B659EEB6BD3E0F2DCF60B7C7D8FA39E77E72",
+      "id": "github_release/github.com/astral-sh/uv/0.13.13/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "3D03ADBDD9F943190A6CC21042396D084F5389A2F2FDEEA947616ED8F39D90F5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.12/uv-x86_64-pc-windows-msvc.zip",
-      "checksum": "12C4AA5774D2924CBC8B9B7A6B351951F9DFC5D7F11995742ED558434114BD1D",
+      "id": "github_release/github.com/astral-sh/uv/0.13.13/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "B656D0FEE47BFAC6D2656743C74131B248AAADCFA7359FA0B0C05B07D8ED576A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.12/uv-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "0161AE6528ADAF5E9D4520BDBE8D55F88DE35A3EE6E1EC2DB6DA9B0358E859F1",
+      "id": "github_release/github.com/astral-sh/uv/0.13.13/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "926D1122D4033FC7FF0D710D65430D98FDB2FAD1FD527EE7FB78AD244910A271",
       "algorithm": "sha256"
     },
     {
@@ -71,28 +71,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.171.0/hugo_0.171.0_darwin-universal.pkg",
-      "checksum": "432D5077CBC728E003B0B129AA4B36DC5ED6D1DFF5649701FFAAC2BA474E869A",
+      "id": "github_release/github.com/gohugoio/hugo/v0.171.1/hugo_0.171.1_darwin-universal.pkg",
+      "checksum": "B73248D5343272AF5BA9B7B31910AFCB5CEE34352EF05A6E3B0A89217ABDB6B6",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.171.0/hugo_0.171.0_linux-amd64.tar.gz",
-      "checksum": "1529EE0F88812ADE2F8B3DBEA82F5947E39AF2E95E1D68B2C184DEB066180150",
+      "id": "github_release/github.com/gohugoio/hugo/v0.171.1/hugo_0.171.1_linux-amd64.tar.gz",
+      "checksum": "FAFDF1A78BB49FCF477407E11CB5A4E746CB819AEB870E80253B9E3A6BE3537F",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.171.0/hugo_0.171.0_linux-arm64.tar.gz",
-      "checksum": "73721007354EB6F56EA8945D48B7B9020C29F2A61436D24913DFD93CDD896741",
+      "id": "github_release/github.com/gohugoio/hugo/v0.171.1/hugo_0.171.1_linux-arm64.tar.gz",
+      "checksum": "332A02CF1FB8C15717BEFAB8D80B03D47041820C208F614C6C40E3C424067F6F",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.171.0/hugo_0.171.0_windows-amd64.zip",
-      "checksum": "DFB3CE650476A9DD310F3A0A46AF48E57842C7F19460BF2D5D17E023FE12B21F",
+      "id": "github_release/github.com/gohugoio/hugo/v0.171.1/hugo_0.171.1_windows-amd64.zip",
+      "checksum": "5E53229DD0EF03B555647E2694D3E35B8C5ABF494D5438F6FE031820201F58AE",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.171.0/hugo_0.171.0_windows-arm64.zip",
-      "checksum": "2C7BA970CF14179E7C78396A1A0FA3DE0DD1CB8D24747F4B14FCE076E24AB7CA",
+      "id": "github_release/github.com/gohugoio/hugo/v0.171.1/hugo_0.171.1_windows-arm64.zip",
+      "checksum": "473A9565B8AE71EB0987395E52FC01B4AC475FC240FDA8237E31875427D4C33F",
       "algorithm": "sha256"
     },
     {
@@ -151,33 +151,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_darwin_amd64.tar.gz",
-      "checksum": "FDFB490D3373BB93B7D58C1729F8069DD05C95EAB47CF1D261E53C06E4CA8C1E",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_darwin_amd64.tar.gz",
+      "checksum": "3314BB032CA6CBB83191D293879E786B5F00FBB8DEF36FBC1481F06899874953",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_darwin_arm64.tar.gz",
-      "checksum": "7D47A96CEA99C64D6913417BF886CCB704E0D248B0A35EF4CCB1D1930988CFD0",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_darwin_arm64.tar.gz",
+      "checksum": "AA2D31BE1E9D4491A5B19C27FDA14EE507CB54475F22F8181FD016EB2678C56C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_linux_amd64.tar.gz",
-      "checksum": "7A66F09F72BBD3CB581763A7B22825438137AD8EE56D596321609EE364DD6B42",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_linux_amd64.tar.gz",
+      "checksum": "7AB90EC65E71E0197D0D54D0F95DD0C6B7A454F8B772CC2B51FF81B1DED59F74",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_linux_arm64.tar.gz",
-      "checksum": "F264358D016768FF05CE9DF1ED746533FA224266A81F63C2791BDECA40D94153",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_linux_arm64.tar.gz",
+      "checksum": "3559D9E03DC6412B550219C2F76144135637000BDDDA53205AAEF03E5DE31FA3",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_windows_amd64.tar.gz",
-      "checksum": "28BD657F562DA91690530628D1C6085C09EE750E321BD7FC31A75B2D02B68FED",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_windows_amd64.tar.gz",
+      "checksum": "1BC92248086A0D1D0D2129980190A45FC41CBFF615C20B2951A0BEFECDCE4130",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/kayac/ecspresso/v3.0.0/ecspresso_3.0.0_windows_arm64.tar.gz",
-      "checksum": "8E6D8D36BB7BCB279B03E8C11A33BC8541EC1F8E4BE1C860DDE290ED7EB3A8A2",
+      "id": "github_release/github.com/kayac/ecspresso/v3.0.1/ecspresso_3.0.1_windows_arm64.tar.gz",
+      "checksum": "0C91AA480B201200EF20B3E6364EB1883034BBCBB562961488C28FC0D72AB774",
       "algorithm": "sha256"
     },
     {
@@ -371,18 +371,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.43.1.pkg",
-      "checksum": "9572D606A47FE3EEAC2DE0FEEE774451058DC83EAC42531908186B1ED8B29AB0",
+      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.43.3.pkg",
+      "checksum": "B71CB83E77382AE06700840A2EE647550637D437E0B42A72DDB2C4769000D20A",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.1.zip",
-      "checksum": "A21ACDA296FF391795C2CD70F500FBF1668D0BA9893F52F5B5FFAC33EFF4FA9A",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.3.zip",
+      "checksum": "E73C277E4E1F3E374092915AB9EAFF6622578FAE64EA4BB27DBDF073ACF20CA7",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.1.zip",
-      "checksum": "7BA41EB459DE9FCB6A631E4B3174D343F36DB868E83932B1E14F1DF87D9E34D7",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.3.zip",
+      "checksum": "9308A3D27AA5F34985ED59FF79BFD29B5378D407EEE9D507F86E8F8DA5A17919",
       "algorithm": "sha256"
     },
     {
@@ -416,28 +416,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/get.helm.sh/helm-v4.3.2-darwin-amd64.tar.gz",
-      "checksum": "9E0068E9AE18C441D27388190EE7F53AE65EBA44BFE910B40BDAC44C4B51FA71",
+      "id": "http/get.helm.sh/helm-v4.3.3-darwin-amd64.tar.gz",
+      "checksum": "5507653DC84C6DF03802241446486777B421737EA15CF16F5BC59DB8B31244FE",
       "algorithm": "sha256"
     },
     {
-      "id": "http/get.helm.sh/helm-v4.3.2-darwin-arm64.tar.gz",
-      "checksum": "6F3421DE3A8CC2AC578C8CFB33B8EDDE290DDE2871BC1BAB12E24F2E5CAEAA90",
+      "id": "http/get.helm.sh/helm-v4.3.3-darwin-arm64.tar.gz",
+      "checksum": "F9159AFCA8952E25E7FD4F9B74B07CB402B11A6C38C5366F930CFD2EF27F5462",
       "algorithm": "sha256"
     },
     {
-      "id": "http/get.helm.sh/helm-v4.3.2-linux-amd64.tar.gz",
-      "checksum": "D1C0278D46BEAB79582D7E50F5B3DC206944BA8E577CDE618513FD07DAA53983",
+      "id": "http/get.helm.sh/helm-v4.3.3-linux-amd64.tar.gz",
+      "checksum": "6CDF79E68DA335E67F615C89C9FF090FF4733DBFEF5EE8FD5F93FFBDD7460656",
       "algorithm": "sha256"
     },
     {
-      "id": "http/get.helm.sh/helm-v4.3.2-linux-arm64.tar.gz",
-      "checksum": "DF31CB61680EF728F82C770E5280DD565617BEE6B039D37E85C677288BE4BBB0",
+      "id": "http/get.helm.sh/helm-v4.3.3-linux-arm64.tar.gz",
+      "checksum": "4DF87B2EB63600185B960EFB3EB16524E4CC50A0165555943639FAE4CA462637",
       "algorithm": "sha256"
     },
     {
-      "id": "http/get.helm.sh/helm-v4.3.2-windows-amd64.tar.gz",
-      "checksum": "03AF0DB72F7BA1108065365A21E2A9E581A6FDF9FD8191156373E17AAB75E4DC",
+      "id": "http/get.helm.sh/helm-v4.3.3-windows-amd64.tar.gz",
+      "checksum": "B2CBA65F8EC3DE4F35CE499A1EA09774568CF8BCA1B61569EF52BC67C5B8F011",
       "algorithm": "sha256"
     },
     {
