@@ -41,6 +41,7 @@ RUN apt-get update && \
       ffmpeg \
       file \
       fish \
+      fonts-ipaexfont-gothic \
       fortune-mod \
       fzf \
       gh \
@@ -49,6 +50,7 @@ RUN apt-get update && \
       golang \
       golang-docker-credential-helpers \
       gosu \
+      graphviz \
       grim \
       hugo \
       imagemagick \
