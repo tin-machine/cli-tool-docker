@@ -325,7 +325,7 @@ FROM base AS tools
 COPY --from=lean-install /opt/lean /opt/lean
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 ARG TARGETARCH
-ARG PI_CODING_AGENT_VERSION=1.10.0
+ARG PI_CODING_AGENT_VERSION=1.11.0
 
 ENV CLOUDSDK_INSTALL_DIR=/usr/local/google-cloud-sdk \
     AQUA_VERSION=v2.65.2 \
