@@ -419,6 +419,28 @@ RUN set -eux; \
     rm -rf "$LYCHEE_TARBALL" "/tmp/lychee-${LYCHEE_ARCH}"; \
     lychee --version
 
+# gws (Google Workspace CLI)
+# aqua registry に無いため、lychee と同じく Release の musl バイナリを sha256 固定で入れる
+ARG GWS_VERSION=v0.22.5
+RUN set -eux; \
+    case "$TARGETARCH" in \
+      amd64) \
+        GWS_ARCH=x86_64; \
+        GWS_SHA256=4db473dde4b1ab872e4ff35d769b0d4af1f1a6441a605e79d5cf8ada9c87e920 ;; \
+      arm64) \
+        GWS_ARCH=aarch64; \
+        GWS_SHA256=e700fe63524932b10ec2130b47ece90aa850e66005fe52ccfc4cf8767bf9919a ;; \
+      *) echo "Unsupported TARGETARCH: $TARGETARCH" >&2; exit 1 ;; \
+    esac; \
+    GWS_TARBALL="/tmp/gws.tar.gz"; \
+    curl -fsSL -o "$GWS_TARBALL" "https://github.com/googleworkspace/cli/releases/download/${GWS_VERSION}/google-workspace-cli-${GWS_ARCH}-unknown-linux-musl.tar.gz"; \
+    echo "${GWS_SHA256}  ${GWS_TARBALL}" | sha256sum -c -; \
+    mkdir /tmp/gws-x; \
+    tar -xzf "$GWS_TARBALL" -C /tmp/gws-x; \
+    install -m0755 /tmp/gws-x/gws /usr/local/bin/gws; \
+    rm -rf "$GWS_TARBALL" /tmp/gws-x; \
+    gws --version
+
 # fff-mcp (AI file-search MCP server)
 ARG FFF_MCP_VERSION=v0.9.5
 RUN set -eux; \
