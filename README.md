@@ -105,8 +105,10 @@ Use $add-cli-tool to add <tool-name> to cli-tool-docker.
 
 Renovate は `renovate.json` で GitHub Actions の digest pin と aqua package 更新を扱う。
 release timestamp が取れる version update は `minimumReleaseAge: 14 days` の対象なので、新しい release が出ても 14 日経ってから PR が来る。
-GitHub Actions の初回 pin や digest 更新は、Renovate の update type 上 `minimumReleaseAge` の対象外になる場合がある。
+GitHub Actions の digest 更新では、候補の取得時に公開日時が見つかっても、PR ブランチの判定に日時が引き継がれず、`renovate/stability-days` が保留のままになることがある。Renovate 44.239.1 で確認済み。[Renovate #45236](https://github.com/renovatebot/renovate/issues/45236)
 Renovate は `.github/workflows/renovate.yml` の scheduled workflow で self-hosted 実行し、対象 repository は `.github/renovate-global.json` の `repositories` で明示する。
+
+`gh pr checks <番号>` で `renovate/stability-days` だけが保留の場合は、`LOG_LEVEL=debug` の `renovate --dry-run=full` で対象ブランチを確認する。該当する依存名と `updateType: digest` が `releaseTimestamp` 欠落のログに出る場合、経過日数を待ってもその候補の判定は変わらない。
 
 `aqua.yaml` は checksum 必須にしている。
 aqua 管理 package を追加・更新した時は、次で `aqua-checksums.json` も更新する。
