@@ -365,7 +365,7 @@ RUN curl -sSfL -o /tmp/aqua.tar.gz "https://github.com/aquaproj/aqua/releases/do
 WORKDIR /
 
 # Volta（公式スクリプトで確実に導入）
-ARG CODEX_VERSION=0.178.0
+ARG CODEX_VERSION=0.179.0
 RUN curl -fsSL https://get.volta.sh | bash -s -- --skip-setup && \
     mkdir -p "$VOLTA_HOME" && \
     volta install node@v24.22.1 && \
